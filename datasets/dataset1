@@ -1,1 +1,35 @@
+Table S1: List of PDB entries of antigen-antibody complexes of the H1N1 virus.
+S.No	PDB_ID	Organism	Antigen (An)	Antibody (Ab)
+1	6XQ4	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin	S8V2-47 (Heavy and Light chain)
+2	6XGC	Influenza A virus (A/Michigan/45/2015(H1N1)), Macaca fascicularis	Hemagglutinin HA2, and HA1 chain	1C4 Fab  (Heavy and Light chain)
+3	6WHK	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin HA1 chain	Fab (Heavy and Light chain)
+4	6Q23	Influenza A virus (A/California/04/2009(H1N1)), Homo sapiens	Neuraminidase	1G01 Fab kappa light chain, and 1G01 Fab IgG1 heavy chain
+5	6Q18	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin	H1244 Fab heavy chain, and H1244 Fab lambda chain
+6	6Q0L	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin	Fab lambda chain, and Fab heavy chain
+7	6Q0I	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin	Fab lambda chain, and Fab heavy chain
+8	6Q0H	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin	Fab lambda chain, and Fab heavy chain
+9	6Q0E	Influenza A virus (A/Beijing/262/1995(H1N1)), Homo sapiens	Hemagglutinin	Fab heavy chain, and Fab lambda light chain
+10	6OC3	Homo sapiens, Influenza A virus (A/Solomon Islands/3/2006(H1N1))	Hemagglutinin	Light chain of FluA-20 Fab, and Heavy chain of FluA-20 Fab
+11	6LXI	Influenza A virus (A/Brevig Mission/1/1918(H1N1)), Homo sapiens	Neuraminidase	Light chain of Z2B3 Fab, and Heavy chain of Z2B3 Fab
+12	6HJQ	Influenza A virus (A/mallard/Alberta/35/1976(H1N1)), Homo sapiens	Hemagglutinin	Light chain of FISW84 Fab, and Heavy chain of FISW84 Fab
+13	6HJP	Influenza A virus (A/mallard/Alberta/35/1976(H1N1)), Homo sapiens	Hemagglutinin	Light chain of FISW84 Fab Fragment, and Heavy chain of FISW84 Fab Fragment
+14	6FYT	Influenza A virus (A/Solomon Islands/3/2006(H1N1)), Lama glama	Hemagglutinin	Single domain antibody SD38
+15	5W6G	Influenza A virus (A/Solomon Islands/3/2006(H1N1)), Homo sapiens	Hemagglutinin HA2, and Hemagglutinin HA1	6649 antibody light chain, and 6649 antibody heavy chain
+16	5W0D	Influenza A virus (A/Solomon Islands/3/2006(H1N1)), Homo sapiens	Hemagglutinin HA1	Lineage K03.12 UCA antibody light chain, and Lineage K03.12 UCA antibody heavy chain
+17	5UGY	Influenza A virus (A/Solomon Islands/3/2006(H1N1)), Homo sapiens	Hemagglutinin HA2, and Hemagglutinin HA1	CH65 light chain, and CH65 heavy chain
+18	5UG0	Influenza A virus (A/Solomon Islands/3/2006(H1N1)), Homo sapiens	Hemagglutinin HA2, and Hemagglutinin HA1	2897 heavy chain, and 2897 light chain
+19	5K9O	Homo sapiens, Influenza A virus (A/California/04/2009(H1N1))	Hemagglutinin	31.b.09 Light Fv, and 31.b.09 Heavy Fv
+20	5GJS	Influenza A virus (A/California/04/2009(H1N1)), Homo sapiens	Hemagglutinin	heavy chain of human neutralizing antibody 3E1, and light chain of human neutralizing antibody 3E1
+21	5C0S	Influenza A virus (A/New Caledonia/20/1999(H1N1)), HIV-1 M:B_HXB2R, Tequatrovirus T4, Homo sapiens	Hemagglutinin, Envelope glycoprotein, Fibritin fusion protein	CR6261 antibody light chain, and CR6261 antibody heavy chain
+22	5C0R	Influenza A virus (A/New Caledonia/20/1999(H1N1)), HIV-1 M:B_HXB2R, Tequatrovirus T4, Mus musculus	Hemagglutinin, Envelope glycoprotein, Fibritin fusion protein	C179 Fab light chain, and C179 Fab heavy chain
+23	4YK4	Homo sapiens, Influenza A virus (A/Solomon Islands/3/2006(H1N1))	Hemagglutinin	641 I-9 VLCL antibody, and 641 I-9 VHCH antibody
+24	4PY8	Influenza A virus (A/South Carolina/1/1918(H1N1)), Homo sapiens	Hemagglutinin HA2 chain, and Hemagglutinin HA1 chain	Antibody 3.1 light chain, and Antibody 3.1 heavy chain
+25	4LVH	Influenza A virus (A/Korea/01/2009(H1N1)), Mus musculus	Hemagglutinin	Monoclonal Antibody L-Chain and Monoclonal Antibody H-chain
+26	4HKX	Influenza A virus (A/Solomon Islands/3/2006(H1N1)), Homo sapiens	Hemagglutinin HA1	CH67 light chain, and CH67 heavy chain
+27	4GXU	Influenza A virus (A/Brevig Mission/1/1918(H1N1)), Homo sapiens	Hemagglutinin HA2 chain, and Hemagglutinin HA1 chain	Antibody 1F1, light chain, and Antibody 1F1, heavy chain
+28	4F15	Influenza A virus (A/Korea/01/2009(H1N1)), Mus musculus	Hemagglutinin	Fab fragment, light chain, and Fab fragment, heavy chain
+29	3ZTN	Influenza A virus (A/California/04/2009(H1N1)), Homo sapiens	Haemagglutinin	FI6V3 Antibody Light Chain, and FI6V3 Antibody Light Chain
+30	3LZF	Influenza A virus (A/South Carolina/1/1918(H1N1)), Homo sapiens	Hemagglutinin, HA2 Subunit, and Hemagglutinin, HA1 Subunit	2D1 Fab, Light Chain, and 2D1 Fab, Heavy Chain
+31	3GBN	Influenza A virus (A/Brevig Mission/1/1918(H1N1)), Homo sapiens	Hemagglutinin	Fab Lambda Light Chain, and Fab Heavy Chain
+32	5WKO	Homo sapiens, Influenza A virus (A/California/04/2009(H1N1)), Influenza A virus (A/Uganda/MUWRP-176/2010(H1N1))	Hemagglutinin	Antibody 27F3 light chain and Antibody 27F3 heavy chain
 
