@@ -1,1 +1,32 @@
+Table S2: List of PDB entries of antigen-antibody complexes of the SARS-CoV-2 virus.
+PDB_ID	Organism	Antigen (An)	Antibody (Ab)
+7XNF	Homo sapiens, Pangolin coronavirus	Spike protein S1	P2C-1F11 Lambda chain, and P2C-1F11 Heavy Chain
+8DCC	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	P2B-2F6 Fab heavy chain, and P2B-2F6 Fab light chain
+8DCE	Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S1	C144 scFv
+8YUB	Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S2'	Neutralizing antibody CC25.4 light chain, and Neutralizing antibody CC25.4 heavy chain
+7XSW	Homo sapiens, Pangolin coronavirus	Spike protein S1	S309 Lambda Chain, and S309 Heavy Chain
+7KN6	Severe acute respiratory syndrome coronavirus 2, Vicugna pacos, Homo sapiens	Spike protein S1	CC12.3 Fab light chain, CC12.3 Fab heavy chain, and VHH V
+7KN7	Severe acute respiratory syndrome coronavirus 2, Vicugna pacos, Homo sapiens	Spike protein S1	CC12.3 Fab light chain, VHH W, and CC12.3 Fab heavy chain
+7KN5	Severe acute respiratory syndrome coronavirus 2, Vicugna pacos	Spike protein S1	VHH U, and VHH E
+7YTN	Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S1	Light chain of Fab, and Heavy chain of Fab
+8EDF	Bos taurus, Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S1	SKD Fab heavy chain, and SKD Fab Light chain
+7M53	Severe acute respiratory syndrome coronavirus 2, Mus musculus	Spike glycoprotein stem helix peptide	B6 antigen-binding (Fab) fragment light chain, and B6 antigen-binding (Fab) fragment heavy chain
+8DAO	Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S2 fusion peptide	COV44-79 light chain constant domain, COV44-79 heavy chain constant domain, COV44-79 light chain variable domain, and COV44-79 heavy chain variable domain
+7TE1	Homo sapiens	Spike protein S1	Ab17 light chain, and Ab17 heavy chain
+8CWJ	Homo sapiens, Pangolin coronavirus	Spike glycoprotein	Light chain of 4C12-B12 antibody Fab, Heavy chain of 4C12-B12 antibody Fab, Light chain of CR3022 antibody Fab, and Heavy chain of CR3022 antibody Fab
+7VZT	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	GH12-LIGHT, and GH12-Heavy
+9C6Y	Homo sapiens, Severe acute respiratory syndrome coronavirus	Spike protein S2'	Light chain of COV2-3906 Fab, and Heavy chain of COV2-3906 Fab
+7BWJ	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	antibody light chain, and antibody heavy chain
+8C8P	Mus musculus, Severe acute respiratory syndrome coronavirus 2	Spike glycoprotein,SARS-CoV-2 spike glycoprotein	Heavy-chain-only antibody 10D12
+9ARU	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike glycoprotein	COVA2-15 kappa chain variable region, COVA2-15 heavy chain variable region,
+9TVT	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	3D2 FAB LIGHT CHAIN, 3D2 FAB HEAVY CHAIN, 1D1 FAB LIGHT CHAIN, and 1D1 FAB HEAVY CHAIN
+7CR5	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Severe acute respiratory syndrome coronavirus 2	monoclonal antibody chain L, and monoclonal antibody chain H
+8BE1	Mus musculus, Severe acute respiratory syndrome coronavirus 2	Spike protein S1	Antibody heavy chain, and Antibody light chain
+8GB6	Severe acute respiratory syndrome coronavirus 2, Macaca mulatta	Spike protein S1	21B6 Light chain, and 21B6 Heavy chain
+8F0I	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	COVA309-22 light chain, and COVA309-22 heavy chain
+7X7O	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	UT28K Fab, light chain, and UT28K Fab, heavy chain
+7E3O	Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S1	nCoV617 Heigh Chain, and nCoV617 Light Chain
+8ELO	Severe acute respiratory syndrome coronavirus 2, synthetic construct, Homo sapiens	Spike protein S1	CC12.1 Fab light chain, CC12.1 Fab heavy chain, and Nanobody Nb-C4-225
+7FCQ	Severe acute respiratory syndrome coronavirus 2, Homo sapiens	Spike protein S1	P14-44 antibody Fab fragment light chain, and P14-44 antibody Fab fragment heavy chain
+8D6Z	Homo sapiens, Severe acute respiratory syndrome coronavirus 2	Spike protein S2 fusion peptide Neutralizing antibody COV91-27 light chain, and Neutralizing antibody COV91-27 heavy chain
 
