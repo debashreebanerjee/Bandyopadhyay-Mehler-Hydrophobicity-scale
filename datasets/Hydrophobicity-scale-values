@@ -1,1 +1,6 @@
-
+Amino Acid	BM Score	Amino Acid	BM Score	Amino Acid	BM Score	Amino Acid	BM Score
+Cys (C)	+1.15	Ile (I)	+0.97	Leu (L)	+0.87	Phe (F)	+0.85
+Val (V)	+0.83	Trp (W)	+0.67	Tyr (Y)	+0.60	Met (M)	+0.54
+Ala (A)	+0.33	Pro (P)	+0.32	His (H)	+0.25	Thr (T)	+0.21
+Ser (S)	+0.05	Gly (G)	0.00	Arg (R)	−0.01	Gln (Q)	−0.05
+Asn (N)	−0.07	Asp (D)	−0.22	Glu (E)	−0.24	Lys (K)	−0.40
