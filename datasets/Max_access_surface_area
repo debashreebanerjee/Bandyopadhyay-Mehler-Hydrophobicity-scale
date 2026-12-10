@@ -1,1 +1,23 @@
-
+Table S4: Maximum Accessible Surface Area (ASA) theoretical values considered in calculating Relative Solvent Accessible Area (RSA) for the GETAREA tool based on the given protein structure (Tien et al. 2013).
+Residue	Theoretical 
+ALA	129
+PRO	159
+LEU	201
+GLN	225
+GLY	104
+ASN	195
+CYS	167
+SER	155
+VAL	174
+TRP	285
+ILE	197
+GLU	223
+LYS	236
+TYR	263
+THR	172
+PHE	240
+ASP	193
+ARG	274
+HIS	224
+MET	224
+Reference: Tien, M.Z., Meyer, A.G., Sydykova, D.K., Spielman, S.J. and Wilke, C.O. (2013). Maximum allowed solvent accessibilities of residues in proteins. PLoS One, 8(11), e80635
