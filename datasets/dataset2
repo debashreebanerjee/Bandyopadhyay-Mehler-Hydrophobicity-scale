@@ -14,9 +14,7 @@ S.No	UniProt_ID	SARS-CoV-2 proteome regions	Mechanisms involved	PDB_ID
 12	A0A663DJA2	Hypothetical ORF10 protein	Presumably not expressed	7YC2
 13	P0DTG1	ORF3c protein	Unknown, host-virus modulation?	No_PDB#
 14	P0DTF1	ORF3b protein	Unknown, host-virus modulation?	No_PDB#
-15	P0DTC6	ORF6 protein	Disrupts interferon signaling by preventing nuclear import of proteins	7VPH
-16	P0DTC9	Nucleoprotein	Viral genome packaging	9WBD 
-17	P0DTD2	ORF9b protein 	Disrupts host RLR* innate antiviral pathway	9N55
+
 
 *   - Endosomal Sorting Complexes Required for Transport (ESCRT), Bone Marrow Stromal Cell Antigen 2 (BST2), Major Histocompatibility complex (MHC), Retinoic acid-inducible gene I (RIG-I)-like receptors (RLR). 
 #  - No_PDB means there is no relevant PDB available for the UniProt. 
